@@ -1,0 +1,11 @@
+# Trail Journal
+
+This small Python example adds up miles across three entries.
+
+| Entry | Count |
+| --- | ---: |
+| Creekside | 12 |
+| Ridgeline | 8 |
+| Willow | 14 |
+
+Run `python3 tally.py` to see `Trail Journal - 34 miles`.
